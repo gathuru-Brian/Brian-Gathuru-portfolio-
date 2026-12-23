@@ -44,6 +44,8 @@
 
                 <a href="#about" class="nav-link">About</a>
 
+                <a href="#focus" class="nav-link">Focus</a>
+
                 <a href="#experience" class="nav-link">Experience</a>
 
                 <a href="#projects" class="nav-link">Projects</a>
@@ -55,25 +57,13 @@
             </nav>
 
             <div class="nav-actions">
-
-                <button
-                    class="theme-toggle"
-                    id="themeToggle"
-                    aria-label="Toggle theme">
-
-                    <i class="fas fa-moon"></i>
-
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
                 </button>
 
-                <button
-                    class="menu-toggle"
-                    id="menuToggle"
-                    aria-label="Open menu">
-
-                    <i class="fas fa-bars"></i>
-
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
                 </button>
-
             </div>
 
         </div>
@@ -95,35 +85,23 @@
                         HELLO, I'M
                     </p>
 
-                    <h1>
+                    <h1 id="heroName">
                         Brian Gathuru
                         <span>Kuria</span>
                     </h1>
 
-                    <h2>
+                    <h2 id="heroTitle">
                         Data Analytics | Data Migration | Insights
                     </h2>
 
-                    <p class="hero-description">
+                    <p class="hero-description" id="heroDescription">
                         I turn complex data into reliable insights,
                         practical solutions, and business-ready decisions
                         through analytics, visualization, and thoughtful
                         technology implementation.
                     </p>
 
-                    <div class="hero-highlights">
-                        <div class="highlight-pill">
-                            <i class="fas fa-chart-line"></i>
-                            <span>Data Analysis</span>
-                        </div>
-                        <div class="highlight-pill">
-                            <i class="fas fa-database"></i>
-                            <span>Data Migration</span>
-                        </div>
-                        <div class="highlight-pill">
-                            <i class="fas fa-bullseye"></i>
-                            <span>Business Intelligence</span>
-                        </div>
+                    <div class="hero-highlights" id="heroHighlights">
                     </div>
 
                     <div class="hero-buttons">
@@ -134,7 +112,7 @@
                         </a>
 
                         <a
-                            href="assets/Brian-Kuria-CV.pdf"
+                            href="assets/Brian-Kuria_Gathuru.pdf"
                             class="btn btn-secondary"
                             target="_blank"
                         >
@@ -176,14 +154,10 @@
                         <div class="profile-image-container">
 
                             <img
-                                src="images/data analyst.jpg"
+                                src="images/data_analyst.jpg"
                                 alt="Brian Gathuru Kuria"
                                 class="profile-image"
                                 >
-
-                            <div class="image-hint">
-                                Replace with your preferred profile photo in the images folder.
-                            </div>
 
                         </div>
 
@@ -251,42 +225,32 @@
 
                     <div class="about-text">
 
-                        <p>
-                            I am a data-focused professional with strong
-                            interest in analytics, business intelligence,
-                            and data migration projects that improve data
-                            quality, reliability, and decision-making.
-                        </p>
+                        <div id="aboutParagraphs">
+                            <p>
+                                I am a data-focused professional with strong
+                                interest in analytics, business intelligence,
+                                and data migration projects that improve data
+                                quality, reliability, and decision-making.
+                            </p>
 
-                        <p>
-                            My experience spans data analysis, reporting,
-                            visualization, process support, and working with
-                            structured data in practical business environments.
-                            I enjoy combining technical skills with clear
-                            communication to deliver solutions that are both
-                            useful and dependable.
-                        </p>
+                            <p>
+                                My experience spans data analysis, reporting,
+                                visualization, process support, and working with
+                                structured data in practical business environments.
+                                I enjoy combining technical skills with clear
+                                communication to deliver solutions that are both
+                                useful and dependable.
+                            </p>
 
-                        <p>
-                            I am currently gaining hands-on experience in
-                            data migration and related operational support,
-                            while building a strong foundation in analytics,
-                            data quality, and modern data tools.
-                        </p>
+                            <p>
+                                I am currently gaining hands-on experience in
+                                data migration and related operational support,
+                                while building a strong foundation in analytics,
+                                data quality, and modern data tools.
+                            </p>
+                        </div>
 
-                        <div class="about-highlights">
-                            <div class="about-highlight">
-                                <strong>Current Focus</strong>
-                                <span>Data migration support, validation, and reporting</span>
-                            </div>
-                            <div class="about-highlight">
-                                <strong>Strengths</strong>
-                                <span>Analytical thinking, process discipline, and clear communication</span>
-                            </div>
-                            <div class="about-highlight">
-                                <strong>Interest</strong>
-                                <span>Business intelligence, analytics, and practical tech solutions</span>
-                            </div>
+                        <div class="about-highlights" id="aboutHighlights">
                         </div>
 
                         <a href="#contact" class="text-link">
@@ -451,72 +415,7 @@
                 </div>
 
 
-                <div class="timeline">
-
-                    <div class="timeline-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="timeline-content">
-
-                            <span class="timeline-date">
-                                Research & Development
-                            </span>
-
-                            <h3>
-                                Kenya Re
-                            </h3>
-
-                            <h4>
-                                Research & Development Intern
-                            </h4>
-
-                            <p>
-                                Contributed to research, market intelligence,
-                                monitoring and evaluation, forecasting, and
-                                analytical reporting within the reinsurance
-                                environment. This experience strengthened my
-                                foundation in structured analysis, evidence-based
-                                reporting, and problem-solving.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="timeline-item">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="timeline-content">
-
-                            <span class="timeline-date">
-                                Data & Technology
-                            </span>
-
-                            <h3>
-                                Acentria Group
-                            </h3>
-
-                            <h4>
-                                Data Migration Intern
-                            </h4>
-
-                            <p>
-                                Supported data migration activities through data
-                                validation, quality checks, process documentation,
-                                and coordination with internal teams to ensure
-                                accurate, consistent, and reliable transfer of
-                                information. This role expanded my understanding of
-                                data quality, process discipline, and operational
-                                support in a professional technology setting.
-                            </p>
-
-                        </div>
-
-                    </div>
-
+                <div class="timeline" id="experienceTimeline">
                 </div>
 
             </div>
@@ -550,244 +449,7 @@
                 </div>
 
 
-                <div class="projects-grid">
-
-
-                    <!-- PROJECT 1 -->
-
-                    <article class="project-card featured">
-
-                        <div class="project-image">
-
-                            <div class="project-icon">
-                                <i class="fas fa-chart-line"></i>
-                            </div>
-
-                            <span class="project-category">
-                                Data Analytics
-                            </span>
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                RMIP-DSS
-                            </h3>
-
-                            <p>
-                                Reinsurance Market Intelligence
-                                Platform and Decision Support System
-                                designed to provide market insights,
-                                pricing analytics, portfolio analysis,
-                                and business intelligence.
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Python</span>
-                                <span>Streamlit</span>
-                                <span>Pandas</span>
-                                <span>Plotly</span>
-                                <span>SQL</span>
-
-                            </div>
-
-                            <div class="project-links">
-
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                    GitHub
-                                </a>
-
-                                <a
-    href="projects/rmip-dss.html"
-    class="project-link">
-
-    View Case Study
-
-    <i class="fas fa-arrow-right"></i>
-
-</a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 2 -->
-
-                    <article class="project-card">
-
-                        <div class="project-image">
-
-                            <div class="project-icon">
-                                <i class="fas fa-heart-pulse"></i>
-                            </div>
-
-                            <span class="project-category">
-                                Web Application
-                            </span>
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                HealthConnect
-                            </h3>
-
-                            <p>
-                                Online clinic appointment and
-                                teleconsultation platform connecting
-                                patients and healthcare professionals.
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>Express</span>
-                                <span>MongoDB</span>
-
-                            </div>
-
-                            <div class="project-links">
-
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                    GitHub
-                                </a>
-
-                                <a href="projects/healthconnect.html" class="project-link">
-                                    View Case Study
-                                    <i class="fas fa-arrow-right"></i>
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 3 -->
-
-                    <article class="project-card">
-
-                        <div class="project-image">
-
-                            <div class="project-icon">
-                                <i class="fas fa-tractor"></i>
-                            </div>
-
-                            <span class="project-category">
-                                Agriculture Technology
-                            </span>
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                Kuria Farms Platform
-                            </h3>
-
-                            <p>
-                                A modern agricultural website and
-                                digital platform showcasing farming
-                                activities, products, services,
-                                customer engagement, and farm
-                                information.
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Python</span>
-                                <span>Flask</span>
-                                <span>SQLite</span>
-                                <span>HTML</span>
-                                <span>CSS</span>
-
-                            </div>
-
-                            <div class="project-links">
-
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                    GitHub
-                                </a>
-
-                                <a href="#" class="project-link">
-                                    View Project
-                                    <i class="fas fa-arrow-right"></i>
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 4 -->
-
-                    <article class="project-card">
-
-                        <div class="project-image">
-
-                            <div class="project-icon">
-                                <i class="fas fa-robot"></i>
-                            </div>
-
-                            <span class="project-category">
-                                AI & Insurance
-                            </span>
-
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                AI Insurance Chatbot
-                            </h3>
-
-                            <p>
-                                An intelligent insurance assistant
-                                prototype designed to help users
-                                interact with insurance information
-                                through a conversational interface.
-                            </p>
-
-                            <div class="tech-stack">
-
-                                <span>Python</span>
-                                <span>Flask</span>
-                                <span>AI</span>
-                                <span>JavaScript</span>
-
-                            </div>
-
-                            <div class="project-links">
-
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i>
-                                    GitHub
-                                </a>
-
-                                <a href="#" class="project-link">
-                                    View Project
-                                    <i class="fas fa-arrow-right"></i>
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
+                <div class="projects-grid" id="projectsGrid">
                 </div>
 
             </div>
@@ -815,114 +477,7 @@
                 </div>
 
 
-                <div class="skills-grid">
-
-                    <div class="skill-category">
-
-                        <div class="skill-title">
-
-                            <i class="fas fa-chart-column"></i>
-
-                            <h3>
-                                Data & Analytics
-                            </h3>
-
-                        </div>
-
-                        <div class="skill-list">
-
-                            <span>Python</span>
-                            <span>Pandas</span>
-                            <span>NumPy</span>
-                            <span>SQL</span>
-                            <span>Statistics</span>
-                            <span>Data Cleaning</span>
-                            <span>Data Validation</span>
-                            <span>Excel</span>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-category">
-
-                        <div class="skill-title">
-
-                            <i class="fas fa-chart-pie"></i>
-
-                            <h3>
-                                Visualization
-                            </h3>
-
-                        </div>
-
-                        <div class="skill-list">
-
-                            <span>Power BI</span>
-                            <span>Plotly</span>
-                            <span>Matplotlib</span>
-                            <span>Dashboards</span>
-                            <span>KPI Reporting</span>
-                            <span>Reporting</span>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-category">
-
-                        <div class="skill-title">
-
-                            <i class="fas fa-brain"></i>
-
-                            <h3>
-                                Data Science
-                            </h3>
-
-                        </div>
-
-                        <div class="skill-list">
-
-                            <span>Machine Learning</span>
-                            <span>Predictive Analytics</span>
-                            <span>Statistical Analysis</span>
-                            <span>Model Evaluation</span>
-                            <span>Problem Solving</span>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="skill-category">
-
-                        <div class="skill-title">
-
-                            <i class="fas fa-laptop-code"></i>
-
-                            <h3>
-                                Development
-                            </h3>
-
-                        </div>
-
-                        <div class="skill-list">
-
-                            <span>Flask</span>
-                            <span>Streamlit</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>Git</span>
-                            <span>Documentation</span>
-                            <span>Process Support</span>
-
-                        </div>
-
-                    </div>
-
+                <div class="skills-grid" id="skillsGrid">
                 </div>
 
             </div>
@@ -969,7 +524,7 @@
 
                     <div class="contact-details">
 
-                        <a href="mailto:gathurubryan8@gmail.com">
+                        <a id="contactEmailLink" href="mailto:gathurubryan8@gmail.com">
 
                             <i class="fas fa-envelope"></i>
 
@@ -977,7 +532,7 @@
 
                                 <span>Email</span>
 
-                                <strong>
+                                <strong id="contactEmail">
                                     gathurubryan8@gmail.com
                                 </strong>
 
@@ -986,7 +541,7 @@
                         </a>
 
 
-                        <a href="https://www.linkedin.com/in/bryan-gathuru-a911832b2">
+                        <a id="contactLinkedinLink" href="https://www.linkedin.com/in/bryan-gathuru-a911832b2">
 
                             <i class="fab fa-linkedin-in"></i>
 
@@ -1003,7 +558,7 @@
                         </a>
 
 
-                        <a href="https://github.com/gathuru-Brian">
+                        <a id="contactGithubLink" href="https://github.com/gathuru-Brian">
 
                             <i class="fab fa-github"></i>
 
@@ -1055,6 +610,7 @@
     <!-- JavaScript -->
 
     <script src="js/script.js"></script>
+    <script src="js/content.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,704 @@
+/* =====================================================
+   PROJECT CASE STUDY
+===================================================== */
+
+.project-container {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+
+/* ================= PROJECT HERO ================= */
+
+.project-hero {
+
+    padding:
+        170px 24px
+        100px;
+
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(69, 212, 131, 0.12),
+            transparent 35%
+        );
+}
+
+
+.project-hero .project-container {
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr
+        0.8fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+
+.project-label {
+
+    color: var(--primary);
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.project-hero h1 {
+
+    font-size:
+        clamp(2.8rem, 6vw, 5rem);
+
+    line-height: 1;
+
+    letter-spacing: -3px;
+
+    margin:
+        20px 0
+        25px;
+}
+
+
+.project-hero h1 span {
+
+    display: block;
+
+    color: var(--primary);
+}
+
+
+.project-lead {
+
+    color: var(--text-muted);
+
+    max-width: 700px;
+
+    font-size: 1.05rem;
+}
+
+
+.project-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+    margin-top: 30px;
+}
+
+
+.project-hero-icon {
+
+    height: 360px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 30px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(69, 212, 131, 0.15),
+            transparent 60%
+        ),
+        var(--surface);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.project-hero-icon i {
+
+    color: var(--primary);
+
+    font-size: 7rem;
+
+    opacity: 0.8;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.project-section {
+
+    padding:
+        100px 24px;
+}
+
+
+.project-section.alternate {
+
+    background:
+        rgba(255, 255, 255, 0.015);
+
+    border-top:
+        1px solid var(--border);
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+
+.project-section-title {
+
+    display: flex;
+
+    align-items: baseline;
+
+    gap: 20px;
+
+    margin-bottom: 45px;
+}
+
+
+.project-section-title span {
+
+    color: var(--primary);
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+}
+
+
+.project-section-title h2 {
+
+    font-size:
+        clamp(2rem, 4vw, 3rem);
+
+    letter-spacing: -1px;
+}
+
+
+/* ================= OVERVIEW ================= */
+
+.project-overview-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        0.7fr;
+
+    gap: 70px;
+}
+
+
+.project-overview-grid p {
+
+    color: var(--text-muted);
+
+    margin-bottom: 20px;
+}
+
+
+.overview-card {
+
+    padding: 25px;
+
+    background: var(--surface);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: var(--radius);
+}
+
+
+.overview-card div {
+
+    padding:
+        15px 0;
+
+    border-bottom:
+        1px solid var(--border);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.overview-card div:last-child {
+
+    border-bottom: none;
+}
+
+
+.overview-card span {
+
+    color: var(--text-muted);
+
+    font-size: 0.75rem;
+}
+
+
+.overview-card strong {
+
+    font-size: 0.75rem;
+
+    text-align: right;
+}
+
+
+/* ================= PROBLEM ================= */
+
+.problem-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.problem-card {
+
+    padding: 30px;
+
+    background: var(--surface);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: var(--radius);
+}
+
+
+.problem-card i {
+
+    color: var(--primary);
+
+    font-size: 1.5rem;
+
+    margin-bottom: 20px;
+}
+
+
+.problem-card h3 {
+
+    margin-bottom: 10px;
+}
+
+
+.problem-card p {
+
+    color: var(--text-muted);
+
+    font-size: 0.85rem;
+}
+
+
+/* ================= OBJECTIVES ================= */
+
+.objectives-list {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr;
+
+    gap: 15px;
+}
+
+
+.objectives-list div {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    background: var(--surface);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 12px;
+}
+
+
+.objectives-list span {
+
+    color: var(--primary);
+
+    font-weight: 700;
+}
+
+
+.objectives-list p {
+
+    color: var(--text-muted);
+}
+
+
+/* ================= DASHBOARD ================= */
+
+.dashboard-placeholder {
+
+    min-height: 430px;
+
+    border:
+        1px dashed
+        rgba(69, 212, 131, 0.4);
+
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(69, 212, 131, 0.08),
+            transparent 55%
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.dashboard-placeholder i {
+
+    color: var(--primary);
+
+    font-size: 4rem;
+
+    margin-bottom: 20px;
+}
+
+
+.dashboard-placeholder h3 {
+
+    font-size: 1.4rem;
+
+    margin-bottom: 8px;
+}
+
+
+.dashboard-placeholder p {
+
+    color: var(--text-muted);
+
+    font-size: 0.8rem;
+}
+
+
+.image-note {
+
+    margin-top: 15px;
+
+    color: var(--text-muted);
+
+    font-size: 0.75rem;
+
+    text-align: center;
+}
+
+
+/* ================= FEATURES ================= */
+
+.features-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.feature {
+
+    padding: 25px;
+
+    border:
+        1px solid var(--border);
+
+    background: var(--surface);
+
+    border-radius: var(--radius);
+
+    transition: 0.3s ease;
+}
+
+
+.feature:hover {
+
+    transform: translateY(-5px);
+
+    border-color:
+        rgba(69, 212, 131, 0.4);
+}
+
+
+.feature i {
+
+    color: var(--primary);
+
+    font-size: 1.3rem;
+
+    margin-bottom: 18px;
+}
+
+
+.feature h3 {
+
+    margin-bottom: 8px;
+}
+
+
+.feature p {
+
+    color: var(--text-muted);
+
+    font-size: 0.8rem;
+}
+
+
+/* ================= TECHNOLOGY ================= */
+
+.technology-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+.technology-item {
+
+    padding: 25px;
+
+    background: var(--surface);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.technology-item i {
+
+    color: var(--primary);
+
+    font-size: 1.4rem;
+
+    margin-bottom: 8px;
+}
+
+
+.technology-item strong {
+
+    font-size: 0.9rem;
+}
+
+
+.technology-item span {
+
+    color: var(--text-muted);
+
+    font-size: 0.7rem;
+}
+
+
+/* ================= OUTCOME ================= */
+
+.outcome {
+
+    max-width: 850px;
+
+    padding: 35px;
+
+    background: var(--surface);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 20px;
+
+    display: flex;
+
+    gap: 25px;
+
+    align-items: flex-start;
+}
+
+
+.outcome i {
+
+    color: var(--primary);
+
+    font-size: 1.5rem;
+}
+
+
+.outcome p {
+
+    color: var(--text-muted);
+
+    font-size: 1rem;
+}
+
+
+/* ================= CTA ================= */
+
+.project-cta {
+
+    padding:
+        100px 24px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(69, 212, 131, 0.1),
+            transparent 45%
+        );
+}
+
+
+.project-cta h2 {
+
+    font-size:
+        clamp(2rem, 4vw, 3rem);
+
+    margin-bottom: 10px;
+}
+
+
+.project-cta p {
+
+    color: var(--text-muted);
+}
+
+
+/* ================= BACK BUTTON ================= */
+
+.back-button {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--text-muted);
+
+    font-size: 0.75rem;
+}
+
+
+.back-button:hover {
+
+    color: var(--primary);
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 800px) {
+
+    .project-hero .project-container,
+    .project-overview-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .project-hero-icon {
+
+        height: 280px;
+    }
+
+
+    .problem-grid,
+    .features-grid,
+    .technology-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .objectives-list {
+
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .project-section {
+
+        padding:
+            75px 18px;
+    }
+
+
+    .project-hero {
+
+        padding:
+            130px 18px
+            70px;
+    }
+
+
+    .project-hero h1 {
+
+        font-size: 2.8rem;
+    }
+
+
+    .project-section-title {
+
+        gap: 12px;
+    }
+
+
+    .outcome {
+
+        flex-direction: column;
+    }
+
+}
