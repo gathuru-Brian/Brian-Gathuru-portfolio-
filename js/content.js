@@ -7,26 +7,26 @@ const portfolioData = {
     hero: {
         name: "Brian Gathuru",
         surname: "Kuria",
-        title: "Data Analytics | Data Migration | Insights",
-        description: "I turn complex data into reliable insights, practical solutions, and business-ready decisions through analytics, visualization, and thoughtful technology implementation.",
+        title: "Data Analyst | Web & Software Developer",
+        description: "I build practical web applications and software solutions, and turn complex data into reliable insights through analytics, visualization, and thoughtful technology implementation.",
         highlights: [
-            { icon: "fa-chart-line", label: "Data Analysis" },
-            { icon: "fa-database", label: "Data Migration" },
-            { icon: "fa-bullseye", label: "Business Intelligence" }
+            { icon: "fa-code", label: "Web Development" },
+            { icon: "fa-laptop-code", label: "Software Development" },
+            { icon: "fa-chart-line", label: "Data & Insights" }
         ]
     },
     about: {
         headingLine1: "Turning Data Into",
         headingLine2: "Decisions",
         paragraphs: [
-            "I am a data-focused professional with strong interest in analytics, business intelligence, and data migration projects that improve data quality, reliability, and decision-making.",
-            "My experience spans data analysis, reporting, visualization, process support, and working with structured data in practical business environments. I enjoy combining technical skills with clear communication to deliver solutions that are both useful and dependable.",
-            "I am currently gaining hands-on experience in data migration and related operational support, while building a strong foundation in analytics, data quality, and modern data tools."
+            "I am a data analyst and web/software developer interested in building useful digital products and turning data into clearer decisions.",
+            "My experience spans research, market intelligence, reporting, data validation, migration support, and community technology initiatives. I bring a practical approach to problem-solving, clear communication, and careful delivery.",
+            "Across web applications, software prototypes, analytics, and operational data work, I focus on solutions that are useful, understandable, and dependable."
         ],
         highlights: [
-            { title: "Current Focus", text: "Data migration support, validation, and reporting" },
-            { title: "Strengths", text: "Analytical thinking, process discipline, and clear communication" },
-            { title: "Interest", text: "Business intelligence, analytics, and practical tech solutions" }
+            { title: "Development", text: "Web applications and practical software solutions" },
+            { title: "Data", text: "Analytics, validation, migration support, and reporting" },
+            { title: "Approach", text: "Clear communication and dependable delivery" }
         ]
     },
     experience: [
@@ -59,9 +59,9 @@ const portfolioData = {
         {
             title: "RMIP-DSS",
             category: "Data Analytics",
-            description: "Reinsurance Market Intelligence Platform and Decision Support System designed to provide market insights, pricing analytics, portfolio analysis, and business intelligence.",
+            description: "A decision support concept for reinsurance market intelligence, portfolio analysis, pricing analytics, KPI monitoring, and business insights.",
             tech: ["Python", "Streamlit", "Pandas", "Plotly", "SQL"],
-            github: "#",
+            github: "",
             link: "projects/rmip-dss.html",
             linkLabel: "View Case Study",
             icon: "fa-chart-line",
@@ -70,11 +70,11 @@ const portfolioData = {
         {
             title: "HealthConnect",
             category: "Web Application",
-            description: "Online clinic appointment and teleconsultation platform connecting patients and healthcare professionals.",
+            description: "A healthcare platform concept for connecting patients and healthcare professionals through clinic appointments and teleconsultation.",
             tech: ["React", "Node.js", "Express", "MongoDB"],
-            github: "#",
+            github: "",
             link: "projects/healthconnect.html",
-            linkLabel: "View Case Study",
+            linkLabel: "View Project",
             icon: "fa-heart-pulse"
         },
         {
@@ -82,18 +82,38 @@ const portfolioData = {
             category: "Agriculture Technology",
             description: "A modern agricultural website and digital platform showcasing farming activities, products, services, customer engagement, and farm information.",
             tech: ["Python", "Flask", "SQLite", "HTML", "CSS"],
-            github: "#",
-            link: "#",
+            github: "",
+            link: "projects/kuria-farms.html",
             linkLabel: "View Project",
             icon: "fa-tractor"
+        },
+        {
+            title: "Data Migration Quality Workflow",
+            category: "Data & Software",
+            description: "An experience case study on migration support, data validation, quality checks, and process documentation at Acentria Group.",
+            tech: ["Data Validation", "Data Quality", "Documentation", "Migration Support"],
+            github: "",
+            link: "projects/data-migration.html",
+            linkLabel: "View Case Study",
+            icon: "fa-database"
+        },
+        {
+            title: "Research & Market Intelligence",
+            category: "Research & Analytics",
+            description: "An experience case study covering research, market intelligence, monitoring and evaluation, forecasting, and analytical reporting at Kenya Re.",
+            tech: ["Research", "Market Intelligence", "Forecasting", "Reporting"],
+            github: "",
+            link: "projects/market-intelligence.html",
+            linkLabel: "View Case Study",
+            icon: "fa-magnifying-glass-chart"
         },
         {
             title: "AI Insurance Chatbot",
             category: "AI & Insurance",
             description: "An intelligent insurance assistant prototype designed to help users interact with insurance information through a conversational interface.",
             tech: ["Python", "Flask", "AI", "JavaScript"],
-            github: "#",
-            link: "#",
+            github: "",
+            link: "projects/insurance-chatbot.html",
             linkLabel: "View Project",
             icon: "fa-robot"
         }
@@ -115,9 +135,9 @@ const portfolioData = {
             items: ["Machine Learning", "Predictive Analytics", "Statistical Analysis", "Model Evaluation", "Problem Solving"]
         },
         {
-            title: "Development",
+            title: "Web & Software Development",
             icon: "fa-laptop-code",
-            items: ["Flask", "laravel", "Streamlit", "HTML", "CSS", "JavaScript", "Git", "Documentation", "Process Support"]
+            items: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express", "MongoDB", "Flask", "Laravel", "Streamlit", "Git", "Documentation"]
         }
     ],
     contact: {
@@ -200,14 +220,8 @@ function renderPortfolio() {
                         ${project.tech.map(tech => `<span>${tech}</span>`).join("")}
                     </div>
                     <div class="project-links">
-                        <a href="${project.github}" class="project-link">
-                            <i class="fab fa-github"></i>
-                            GitHub
-                        </a>
-                        <a href="${project.link}" class="project-link">
-                            ${project.linkLabel}
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
+                        ${project.github ? `<a href="${project.github}" class="project-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>` : ""}
+                        ${project.link ? `<a href="${project.link}" class="project-link">${project.linkLabel}<i class="fas fa-arrow-right" aria-hidden="true"></i></a>` : ""}
                     </div>
                 </div>
             </article>
